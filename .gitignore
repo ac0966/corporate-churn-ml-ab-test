@@ -19,12 +19,5 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Data & models (generated artifacts)
-data/*.csv
-models/*.pkl
-
-# Reports (generated)
-reports/*.md
-
 # Jupyter
 .ipynb_checkpoints/
